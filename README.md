@@ -20,8 +20,9 @@
 
 I'm a **Full Stack Developer** based in Recife, Brazil — passionate about building real, working software and teaching others to do the same.
 
-- 🏫 **Programming Teacher** at Fuctura Tecnologia — 6 classes, 90+ students graduated in Java & Python
+- 🏫 **Programming Teacher** at Fuctura Tecnologia — 6 classes, **200+ students** graduated in Java & Python
 - 🔨 Contributor on a **real production project** (BOPE scheduling system) with Java/Spring Boot + PostgreSQL
+- 🎮 Junior developer on **Revista Bíblia 3D**, an AR educational game published on Google Play with **10k+ downloads and a 4.2 rating**
 - 🤖 I work with the **Claude API** both in professional development and as a teaching tool
 - 🎓 Studying **Software Engineering** at Estácio
 - 🌎 **English**: Advanced — full reading, writing & listening; intermediate speaking
@@ -34,14 +35,17 @@ I'm a **Full Stack Developer** based in Recife, Brazil — passionate about buil
 **Backend**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 
 **Frontend**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
@@ -51,6 +55,11 @@ I'm a **Full Stack Developer** based in Recife, Brazil — passionate about buil
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
+**Game Dev**
+
+![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+
 **Tools**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -59,7 +68,7 @@ I'm a **Full Stack Developer** based in Recife, Brazil — passionate about buil
 
 ---
 
-## 🌟 Featured Project — Tatanea Temple
+## 🌟 Featured Project — Tatânea Temple
 
 > *My most dedicated personal project — a full stack web platform for tabletop RPG players.*
 
@@ -77,10 +86,12 @@ I'm a **Full Stack Developer** based in Recife, Brazil — passionate about buil
 
 | Project | Description | Stack |
 |---|---|---|
+| [🎓 CodeQuest](https://github.com/TonhoDevi/codequest) | Gamified programming learning platform with tracks, exercises, submissions and an XP/level/streak system | Kotlin, Spring Boot, PostgreSQL, Flyway, Thymeleaf |
+| 📱 Revista Bíblia 3D | AR educational game, flagship product at Fuctura Tecnologia — published on Google Play with 10k+ downloads and 4.2 rating | Unity, C#, AR, Android |
 | [📚 Library Management System](https://github.com/TonhoDevi/SGBD---Java-v1.3) | Full CRUD for books & categories with layered architecture, DAOs and JPA/Hibernate | Java, PostgreSQL |
 | 📅 BOPE Scheduling App | Shift scheduling system for a real client — backend, DB integration and main booking flow | Java, Spring Boot, PostgreSQL |
 | 📐 Steel Cut Plan Calculator | Web tool for optimizing structural steel beam cuts — used by civil engineering professionals | JavaScript, HTML, CSS |
-| [🎮 Tales of the Dungeons Inquisitors](https://tonhodevi.itch.io/tales-of-the-dungeos-inquisidors) | Complete 2D game with combat, exploration, HUD, animations and published on Itch.io | Godot Engine |
+| [🎮 Tales of the Dungeon Inquisitors](https://tonhodevi.itch.io/tales-of-the-dungeos-inquisidors) | Complete 2D metroidvania with two playable characters, combat, magic, exploration and puzzles | Godot Engine, GDScript |
 
 ---
 
