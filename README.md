@@ -2,7 +2,7 @@
 <h3 align="center">Backend Developer · Java & Spring Ecosystem · Microservices</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/antonio-henrique-bn" target="_blank">
+  <a href="www.linkedin.com/in/antonio-henrique-batista-do-nascimento-4025ab37a" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:antoniohenriquebn@hotmail.com">
@@ -179,5 +179,5 @@ A full stack web platform for tabletop RPG players, built end-to-end as a person
 Open to remote, hybrid, on-site, freelance or full-time backend opportunities.
 
 - Email: antoniohenriquebn@hotmail.com
-- LinkedIn: [linkedin.com/in/antonio-henrique-bn](https://linkedin.com/in/antonio-henrique-bn)
+- LinkedIn: [linkedin.com/in/antonio-henrique-bn](www.linkedin.com/in/antonio-henrique-batista-do-nascimento-4025ab37a)
 - Location: Recife, PE — Brazil
