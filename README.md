@@ -1,183 +1,150 @@
-<h1 align="center">Antonio Henrique</h1>
-<h3 align="center">Backend Developer · Java & Spring Ecosystem · Microservices</h3>
+<h1 align="center">
+  <br>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6DB33F&center=true&vCenter=true&width=500&lines=Antonio+Henrique;Backend+Developer;Java+%26+Spring+Ecosystem" alt="Typing SVG" />
+</h1>
 
 <p align="center">
-  <a href="www.linkedin.com/in/antonio-henrique-batista-do-nascimento-4025ab37a" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <b>Backend Developer · Java & Spring Ecosystem · Microservices</b>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/antonio-henrique-batista-do-nascimento-4025ab37a" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:antoniohenriquebn@hotmail.com">
-    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/TonhoDevi/distribuidora-atacadista" target="_blank">
-    <img src="https://img.shields.io/badge/Microservices%20Project-000000?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/Featured_Project-000000?style=for-the-badge&logo=github&logoColor=white" alt="Microservices Project" />
   </a>
 </p>
 
----
+<br>
 
-## About
+## 🚀 About Me
 
-Backend Developer based in Recife, Brazil, focused on the Java/Spring ecosystem, relational databases and distributed systems design.
+Backend Developer based in **Recife, Brazil**, specializing in the **Java/Spring ecosystem**, relational databases, and distributed systems architecture.
 
-- Programming instructor at Fuctura Tecnologia — Java and Python, 200+ students trained across 6 classes.
-- Contributor to a production system (BOPE shift scheduling) built with Java, Spring Boot and PostgreSQL.
-- Building **Distribuidora Atacadista**, a B2B order-management system designed as a Spring Cloud microservices architecture (service discovery, API gateway, distributed security, async messaging, resilience patterns and observability), developed in progressive phases.
-- Studying Software Engineering at Estácio.
-- Working with the Claude API for both software development and technical teaching.
-- Also work across the full stack when needed — Angular, JavaScript and Supabase/Vercel deployments — as seen in the Tatânea Temple project below.
-- English: advanced reading, writing and listening; intermediate speaking.
-
----
-
-## Tech Stack
-
-**Languages**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-
-**Backend Core**
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-
-**Distributed Systems & Microservices**
-
-![Spring Cloud](https://img.shields.io/badge/Spring_Cloud-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Eureka](https://img.shields.io/badge/Netflix_Eureka-E50914?style=for-the-badge&logo=netflix&logoColor=white)
-![OpenFeign](https://img.shields.io/badge/OpenFeign-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Resilience4j](https://img.shields.io/badge/Resilience4j-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-
-**Security**
-
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-
-**Database & Persistence**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-**Testing**
-
-![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge&logo=java&logoColor=white)
-![Testcontainers](https://img.shields.io/badge/Testcontainers-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-**Observability & Infrastructure**
-
-![Actuator](https://img.shields.io/badge/Spring_Actuator-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-**API Documentation**
-
-![Swagger](https://img.shields.io/badge/Swagger%2FOpenAPI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-
-**Frontend**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-
-**Cloud & Deployment**
-
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-**Game Dev**
-
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![Claude API](https://img.shields.io/badge/Claude_API-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+- 👨‍🏫 **Instructor:** Programming instructor at *Fuctura Tecnologia* (Java & Python), with over 200 students trained across 6 classes.
+- 🛡️ **Production Impact:** Contributor to a live production system for BOPE shift scheduling using Java, Spring Boot, and PostgreSQL.
+- 🏗️ **Core Project:** Developing **Distribuidora Atacadista**, a B2B order-management microservices architecture (Spring Cloud, Service Discovery, API Gateway, Distributed Security, Async Messaging & Observability).
+- 🎓 **Education:** Studying Software Engineering at Estácio.
+- 🤖 **AI Integration:** Integrating Claude API for software automation and technical educational tooling.
+- 🌐 **Full-Stack Competency:** Experienced with Angular, JavaScript, and Supabase/Vercel deployments.
+- 🌍 **Languages:** Native Portuguese · English (Advanced Reading/Writing/Listening, Intermediate Speaking).
 
 ---
 
-## Featured Project — Distribuidora Atacadista
+## 🛠️ Tech Stack
 
-A B2B wholesale order-management system built as a Spring Cloud microservices architecture, developed in progressive phases: domain services first, then synchronous inter-service communication (OpenFeign), service discovery and gateway (Eureka, Spring Cloud Gateway), distributed security (JWT via `auth-service`), and finally asynchronous messaging, resilience patterns and observability.
+<details open>
+  <summary><b>Backend & Microservices (Click to expand/collapse)</b></summary>
+  <br>
+  
+  ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+  ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+  ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+  ![Spring Cloud](https://img.shields.io/badge/Spring_Cloud-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+  ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+  ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+  ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+  ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+  ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+  ![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white)
+</details>
 
-**Services**
+<details>
+  <summary><b>Testing, Infrastructure & Observability</b></summary>
+  <br>
 
-| Service | Responsibility |
-|---|---|
-| `auth-service` | Authentication, JWT issuance/validation, role-based access control |
-| `customer-service` | Customer registration, credit limit, purchase history |
-| `product-service` | Product catalog, volume pricing, stock control |
-| `order-service` | Order creation and orchestration, order state machine |
-| `billing-service` | Invoice generation, payment status |
-| `notification-service` | Event-driven notifications |
+  ![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+  ![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge&logo=java&logoColor=white)
+  ![Testcontainers](https://img.shields.io/badge/Testcontainers-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+  ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+  ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+  ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+  ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+</details>
 
-**Architecture highlights**
+<details>
+  <summary><b>Frontend, Cloud & Game Dev</b></summary>
+  <br>
 
-- One PostgreSQL database per service, versioned with Flyway.
-- Synchronous communication via OpenFeign; asynchronous communication via RabbitMQ/Kafka.
-- Circuit breaker and retry policies with Resilience4j.
-- Centralized configuration with Spring Cloud Config Server.
-- Distributed tracing and metrics via Micrometer, Prometheus and Grafana.
-- Integration testing with Testcontainers (PostgreSQL, RabbitMQ).
-
----
-
-## Featured Project — Tatânea Temple
-
-A full stack web platform for tabletop RPG players, built end-to-end as a personal project.
-
-**[tatanea-temple.vercel.app](https://tatanea-temple.vercel.app)**
-
-- Character sheet creation and full RPG compendium access.
-- Remote database architecture managed with Supabase (PostgreSQL).
-- Continuous deployment via Vercel.
-- Front-end logic built with JavaScript, HTML and CSS.
-- Built entirely from scratch and still growing.
-
----
-
-## Other Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [CodeQuest](https://github.com/TonhoDevi/codequest) | Gamified programming learning platform with tracks, exercises, submissions and an XP/level/streak system | Kotlin, Spring Boot, PostgreSQL, Flyway, Thymeleaf |
-| [Library Management System](https://github.com/TonhoDevi/SGBD---Java-v1.3) | Full CRUD for books and categories with layered architecture, DAOs and JPA/Hibernate | Java, PostgreSQL |
-| BOPE Scheduling App | Shift scheduling system for a real client — backend, database integration and core booking flow | Java, Spring Boot, PostgreSQL |
-| Revista Bíblia 3D | AR educational game, published on Google Play with 10k+ downloads and a 4.2 rating | Unity, C#, AR, Android |
-| Steel Cut Plan Calculator | Web tool for optimizing structural steel beam cuts, used by civil engineering professionals | JavaScript, HTML, CSS |
-| [Tales of the Dungeon Inquisitors](https://tonhodevi.itch.io/tales-of-the-dungeos-inquisidors) | Complete 2D metroidvania with two playable characters, combat, magic, exploration and puzzles | Godot Engine, GDScript |
+  ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+  ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+  ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+  ![Godot Engine](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
+  ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+</details>
 
 ---
 
-## GitHub Stats
+## 🌟 Featured Projects
+
+### 🏬 [Distribuidora Atacadista](https://github.com/TonhoDevi/distribuidora-atacadista)
+> **Spring Cloud Microservices Architecture**
+
+A robust B2B wholesale order-management system designed with progressive architectural evolution: domain-driven services, synchronous inter-service communication (OpenFeign), service discovery (Eureka), API Gateway, JWT security, and asynchronous event messaging.
+
+#### Service Architecture
+| Service | Primary Responsibility |
+| :--- | :--- |
+| `auth-service` | OAuth2/JWT issuance, authentication & RBAC authorization |
+| `customer-service` | Credit limits, customer profiling, purchase history |
+| `product-service` | Tiered pricing engines, catalog management, stock control |
+| `order-service` | Order state-machine, workflow orchestration |
+| `billing-service` | Invoicing engines and payment processing integration |
+| `notification-service` | Asynchronous event-driven customer alerts |
+
+#### Key Technical Highlights
+- **Database per Service:** Isolated PostgreSQL instances managed via Flyway migrations.
+- **Resilience & Fault Tolerance:** Circuit Breakers & Retry mechanisms implemented via Resilience4j.
+- **Observability Stack:** Distributed tracing and custom metrics piped through Micrometer, Prometheus, and Grafana.
+- **Automated Testing:** Containerized integration test suites utilizing Testcontainers.
+
+---
+
+### 🎲 [Tatânea Temple](https://tatanea-temple.vercel.app)
+> **Full-Stack Tabletop RPG Suite**
+
+A complete web application engineered for RPG players to manage character sheets, access structured compendiums, and handle live mechanics.
+- **Backend Infrastructure:** Managed PostgreSQL instance via Supabase.
+- **Frontend Architecture:** Vanilla JavaScript, HTML5, and CSS3.
+- **Deployment Pipeline:** Automated CI/CD flow hosted on Vercel.
+
+---
+
+## 📂 Other Notable Repositories
+
+| Project | Description | Primary Stack |
+| :--- | :--- | :--- |
+| 🎓 **[CodeQuest](https://github.com/TonhoDevi/codequest)** | Gamified learning platform featuring XP tracks, coding streaks, and auto-graders | Kotlin · Spring Boot · PostgreSQL · Thymeleaf |
+| 📚 **[Library Management System](https://github.com/TonhoDevi/SGBD---Java-v1.3)** | Layered system featuring DAOs, relational mapping, and full transactional CRUD | Java · JPA / Hibernate · PostgreSQL |
+| 🛡️ **BOPE Scheduling System** | Real-world military police shift scheduling application | Java · Spring Boot · PostgreSQL |
+| 📱 **Revista Bíblia 3D** | AR educational mobile game (**10k+ Downloads**, 4.2 ★ Rating on Play Store) | Unity · C# · Augmented Reality |
+| 📐 **Steel Cut Plan Calculator** | Structural beam optimization calculator tailored for civil engineering workflows | JavaScript · HTML5 · CSS3 |
+| 🎮 **[Tales of the Dungeon Inquisitors](https://tonhodevi.itch.io/tales-of-the-dungeos-inquisidors)** | 2D Metroidvania featuring duel combat mechanics, magic systems, and puzzles | Godot Engine · GDScript |
+
+---
+
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=TonhoDevi&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TonhoDevi&layout=compact&langs_count=7&theme=tokyonight" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=TonhoDevi&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="TonhoDevi GitHub Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TonhoDevi&layout=compact&langs_count=7&theme=tokyonight" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TonhoDevi&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TonhoDevi&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 ---
 
-## Contact
+## 📬 Connect with Me
 
-Open to remote, hybrid, on-site, freelance or full-time backend opportunities.
+Open for **Remote, Hybrid, On-Site, Freelance, or Full-Time** backend engineering positions.
 
-- Email: antoniohenriquebn@hotmail.com
-- LinkedIn: [linkedin.com/in/antonio-henrique-bn](www.linkedin.com/in/antonio-henrique-batista-do-nascimento-4025ab37a)
-- Location: Recife, PE — Brazil
+- **Email:** [antoniohenriquebn@hotmail.com](mailto:antoniohenriquebn@hotmail.com)
+- **LinkedIn:** [linkedin.com/in/antonio-henrique-bn](https://www.linkedin.com/in/antonio-henrique-batista-do-nascimento-4025ab37a)
+- **Location:** Recife, PE — Brazil
